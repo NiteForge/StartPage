@@ -5,6 +5,7 @@
 [![Playnite 10+](https://img.shields.io/badge/Playnite-10%2B-blue?style=flat-square)](https://playnite.link)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://dsc.gg/goover)
 [![Crowdin](https://badges.crowdin.net/startpage-for-playnite/localized.svg)](https://crowdin.com/project/startpage-for-playnite)
 
 > **StartPageNG** is a highly customizable landing and home screen extension for the [Playnite](https://playnite.link/ "Playnite - video game library manager") video game library manager. It provides flexible grid layouts, movable and resizable panels, custom game shelves, playtime summaries, achievement showcases, and rich integration with third-party extensions.
@@ -12,7 +13,7 @@
 > Originally created as [StartPage](https://github.com/felixkmh/StartPage-for-Playnite) by felixkmh, now modernized, secured, and actively maintained as **StartPageNG** by [gOOvER](https://github.com/gOOvER).
 
 🌐 **Official Showcase & Direct Downloads**: [https://playnite.goover.dev/](https://playnite.goover.dev/)  
-[GitHub Repository](https://github.com/gOOvER/Playnite-StartPage) | [Issue Tracker](https://github.com/gOOvER/Playnite-StartPage/issues)
+[GitHub Repository](https://github.com/gOOvER/Playnite-StartPage) | [Issue Tracker](https://github.com/gOOvER/Playnite-StartPage/issues) | [Discord](https://dsc.gg/goover)
 
 ---
 
@@ -104,6 +105,7 @@ Other extensions can register custom widgets and views with StartPageNG:
 
 If you enjoy StartPageNG and want to support its ongoing development, feel free to support on Ko-fi:
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://dsc.gg/goover)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20gOOvER-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
 
 Direct link: [https://ko-fi.com/goover](https://ko-fi.com/goover)
